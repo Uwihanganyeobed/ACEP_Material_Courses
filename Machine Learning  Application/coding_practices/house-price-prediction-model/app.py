@@ -4,6 +4,8 @@ import joblib
 import pandas as pd
 import os
 
+import utils.transport
+import utils.session
 app = Flask(__name__)
 # Load saved model and encoders
 
